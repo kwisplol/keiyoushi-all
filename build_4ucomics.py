@@ -99,6 +99,37 @@ HBw40zCJEkrHGxOOKuhsCWaH4YSSaTXXqQhpAeBAPSjROpRp+zEDeZEQTJ6RyQX7pSLNvGA0ufhZVkR7
 bpNm9KKhSCgV2hcNqQ22jY9gHvOYxzzmMY95zGMe85jHPH+S5/8BymmmagAYAQA=
 """
 
+KEYSTORE = """
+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
+"""
+
 def run(*args, **kw):
     subprocess.run(args, check=True, **kw)
 
@@ -126,10 +157,8 @@ def main():
                     p = os.path.join(dp, f)
                     z.write(p, os.path.relpath(p, classes))
         ks = os.path.join(td, "ext.keystore")
-        run("keytool", "-genkeypair", "-keystore", ks, "-storepass", "changeit",
-            "-keypass", "changeit", "-alias", "ext", "-keyalg", "RSA", "-keysize", "2048",
-            "-validity", "10000", "-dname", "CN=4ucomics", "-storetype", "JKS",
-            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        with open(ks, "wb") as f:
+            f.write(base64.b64decode(KEYSTORE))
         out = os.path.abspath("4ucomics.jar")
         run("jarsigner", "-keystore", ks, "-storepass", "changeit", "-keypass", "changeit",
             "-signedjar", out, unsigned, "ext")
