@@ -83,7 +83,7 @@ data = gzip.decompress(urllib.request.urlopen(SRC).read())
 out = bytearray()
 for num, wt, val, raw in fields(data):
     if num == 1 and wt == 2:
-        out += len_field(1, b"Keiyoushi All")
+        out += len_field(1, b"Kwisp's Keiyoushi Fork")
     elif num == 2 and wt == 2:
         out += len_field(2, b"KEA")
     elif num == 101 and wt == 2:
