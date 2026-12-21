@@ -1,6 +1,6 @@
 # Kwisp's Keiyoushi Fork
 
-This is just Keiyoushi, but with everything marked Safe so Tachimanga actually shows all the sources instead of hiding the mixed/18+ ones. It updates itself every day, and the extensions still download from Keiyoushi.
+This is just Keiyoushi but with everything marked Safe so Tachimanga actually shows all the sources instead of hiding the mixed/18+ ones. It updates itself every day and the extensions still download from Keiyoushi.
 
 ## Add repo
 
