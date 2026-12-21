@@ -61,7 +61,7 @@ def fourucomics_entry():
         + len_field(4, b"https://4ucomics.com")
     return len_field(1, b"4ucomics") + len_field(2, PKG) \
         + len_field(3, links) + len_field(4, b"1.6") \
-        + var_field(5, 106000) + len_field(6, b"1.6.0") \
+        + var_field(5, 106001) + len_field(6, b"1.6.1") \
         + var_field(7, 1) + len_field(8, source)
 
 def rewrite_wrapper(b):
