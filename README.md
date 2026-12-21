@@ -1,11 +1,13 @@
 # Kwisp's Keiyoushi Fork
 
-Keiyoushi extension index with every extension labeled Safe, so apps that hide Mixed/18+ sources show all of them. Auto-updated daily from Keiyoushi. Extension downloads still come from Keiyoushi unchanged.
+This is just Keiyoushi, but with everything marked Safe so Tachimanga actually shows all the sources instead of hiding the mixed/18+ ones. It updates itself every day, and the extensions still download from Keiyoushi.
 
 ## Add repo
 
-Open https://kwisplol.github.io/keiyoushi-all/ on your phone and tap **Add repo** — it prompts to open your manga app (Mihon, Tachimanga, etc.) and adds this repository.
+Open https://kwisplol.github.io/keiyoushi-all/ on your phone and tap **Add repo** — it should ask to open your app and add this for you.
 
 ## Manual link
 
-Repository link: https://github.com/kwisplol/keiyoushi-all/raw/main/index.pb
+Button not working? Copy this link and paste it into your app instead:
+
+https://github.com/kwisplol/keiyoushi-all/raw/main/index.pb
